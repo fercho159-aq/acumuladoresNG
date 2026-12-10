@@ -474,7 +474,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .info { display: grid; grid-template-columns: 40px 1fr; gap: 12px; }
 .info > .ic { width: 40px; height: 40px; padding: 9px; border-radius: 12px; background: var(--bg-3); color: var(--gold); }
 .info b { display: block; margin-bottom: 2px; }
-.info p { color: var(--muted); }
+.info p, .addr { color: var(--muted); font-style: normal; }
 .info a { color: var(--gold); font-weight: 700; }
 .hours { color: var(--muted); font-size: .95rem; }
 .hours li { display: flex; justify-content: space-between; gap: 18px; padding: 2px 0; }
@@ -484,6 +484,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .footer { padding: 46px 0 120px; border-top: 1px solid var(--line); background: #070708; }
 .footer__in { display: grid; gap: 16px; justify-items: start; }
 .footer p { color: var(--muted); }
+.footer p small { display: block; margin-top: 6px; color: #8a8a94; }
+.footer p a { color: var(--gold); }
 .footer__links { display: flex; gap: 10px; }
 .footer__links a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line-2); transition: .2s; }
 .footer__links a:hover { color: var(--gold); border-color: var(--gold); }

@@ -11,7 +11,7 @@ window.ANG = {
   instagram: 'https://www.instagram.com/acumuladores.nuevageneracion',
   facebook: 'https://www.facebook.com/profile.php?id=61554424127008',
   tiktok: 'https://www.tiktok.com/@acumuladoresang',
-  direccion: 'Km. 33.5, Carr. Federal Pachuca - México, San Pedro Atzompa, Ojo de Agua, Méx.',
+  direccion: 'Km 33.5 Carretera Federal México–Pachuca, San Pedro Atzompa, Ojo de Agua, 55770 Tecámac, Méx.',
   mapsQuery: 'Acumuladores Nueva Generación, Km 33.5 Carr. Federal México-Pachuca, Ojo de Agua, Estado de México',
 
   // ⚠ CONFIRMAR horario real. 0 = domingo … 6 = sábado. [abre, cierra] en horas (24h). null = cerrado.

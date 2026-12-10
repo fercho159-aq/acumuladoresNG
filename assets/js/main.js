@@ -395,10 +395,10 @@
     const pct = $('[data-loader-pct]');
     const o = { v: 0 };
     gsap.timeline({ onComplete: () => loader.remove() })
-      .to('.loader__fill', { width: '100%', duration: 1.1, ease: 'power2.inOut' })
-      .to(o, { v: 100, duration: 1.1, ease: 'power2.inOut', onUpdate: () => (pct.textContent = Math.round(o.v)) }, 0)
+      .to('.loader__fill', { width: '100%', duration: 0.7, ease: 'power2.inOut' })
+      .to(o, { v: 100, duration: 0.7, ease: 'power2.inOut', onUpdate: () => (pct.textContent = Math.round(o.v)) }, 0)
       .to('.loader__batt, .loader__pct, .loader__txt', { scale: 1.1, autoAlpha: 0, duration: .35, ease: 'power2.in', stagger: .04 })
-      .to(loader, { clipPath: 'circle(0% at 50% 50%)', duration: .8, ease: 'expo.inOut' }, '-=.1')
+      .to(loader, { clipPath: 'circle(0% at 50% 50%)', duration: .6, ease: 'expo.inOut' }, '-=.1')
       .add(startSite, '-=.55');
     gsap.set(loader, { clipPath: 'circle(150% at 50% 50%)' });
   } else {

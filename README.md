@@ -34,3 +34,20 @@ Urgencia **real** (no inventada): la barra superior y la caja de urgencia calcul
 5. **Logo**: el "ANG" del header es un placeholder tipográfico; cambiarlo por el logo real (SVG o PNG).
 6. **Mapa**: la búsqueda por dirección puede caer un poco desplazada. Lo ideal es pegar el enlace de su ficha de Google Maps en `mapsQuery`.
 7. **Fotos/videos**: la página funciona sin fotos (las baterías son SVG). Si mandan fotos del local o del equipo (los reels de Instagram son buenos), se pueden sumar al hero o a "Cómo trabajamos".
+
+## SEO
+
+- **Metadatos:** título (56 caracteres), descripción (146), canonical, `robots` con `max-image-preview:large`, hreflang `es-MX`, geo (MX-MEX).
+- **Miniatura para compartir:** `assets/img/og-image.jpg` (1200×630) con Open Graph y Twitter/X completos (WhatsApp, Facebook, X, LinkedIn).
+- **Schema JSON-LD** (`@graph` en `index.html`): `AutoPartsStore` + `AutoRepair` con dirección (CP 55770), horario, zonas que atiende, marcas, catálogo de productos y servicios, redes (`sameAs`); además `WebSite`, `WebPage` y `FAQPage` (igual a las preguntas visibles).
+  No incluye `aggregateRating` ni `review`: Google no muestra estrellas de reseñas propias en negocios locales y las reseñas actuales son de ejemplo.
+- **Archivos:** `robots.txt`, `sitemap.xml`, `site.webmanifest`, `favicon.ico` / `favicon.svg`, `apple-touch-icon.png`, iconos 192/512, `404.html`.
+- **vercel.json:** cabeceras de seguridad, caché larga para librerías y URLs limpias.
+
+### ⚠ Pendientes de SEO
+1. **Dominio:** todo apunta a `https://acumuladoresng.vercel.app`. Si el dominio final es otro, reemplazarlo en `index.html`, `robots.txt` y `sitemap.xml`.
+2. **Horario en el schema:** está copiado del horario de ejemplo de `config.js`. Al confirmar el horario real, cambiarlo en los dos lugares.
+3. **Google Search Console:** verificar el dominio y enviar `sitemap.xml`.
+4. **Perfil de Empresa en Google (Maps):** es lo que más pesa en el SEO local. Usar exactamente el mismo nombre, dirección y teléfono que la web y poner el enlace al sitio.
+5. **Coordenadas:** si se pasa la ubicación exacta (lat/long) del local, agregar `geo` al schema y `ICBM` a los metadatos.
+6. **Miniatura:** si se cambia el diseño, la nueva imagen debe medir 1200×630 y conservar el nombre `og-image.jpg`.
