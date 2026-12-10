@@ -31,7 +31,7 @@ Urgencia **real** (no inventada): la barra superior y la caja de urgencia calcul
 2. **Reseñas e historias**: son de ejemplo. Reemplazarlas con reseñas reales (Google / Facebook / clientes con permiso) y luego poner `resenasDeEjemplo: false`. Publicar reseñas inventadas es engañoso y puede traer problemas con PROFECO.
 3. **Cifra "+1,000 baterías instaladas"**: confirmar o cambiar.
 4. **Garantía de fábrica**: confirmar términos.
-5. **Logo**: el "ANG" del header es un placeholder tipográfico; cambiarlo por el logo real (SVG o PNG).
+5. **Logo**: ya integrado (original en `assets/img/src/`). Versiones: `logo-isotipo.webp` (header, loader, batería), `logo-ang.webp` (footer), `logo-512.png` (Google/schema), iconos y favicon. Si llega en PNG transparente o vector (SVG/AI), conviene regenerarlas con mejor calidad.
 6. **Mapa**: la búsqueda por dirección puede caer un poco desplazada. Lo ideal es pegar el enlace de su ficha de Google Maps en `mapsQuery`.
 7. **Fotos/videos**: la página funciona sin fotos (las baterías son SVG). Si mandan fotos del local o del equipo (los reels de Instagram son buenos), se pueden sumar al hero o a "Cómo trabajamos".
 

@@ -114,6 +114,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .loader__cap { position: absolute; right: -11px; top: 17px; width: 7px; height: 18px; background: var(--gold); border-radius: 0 4px 4px 0; }
 .loader__fill { height: 100%; width: 0%; border-radius: 6px; background: linear-gradient(90deg, var(--gold), var(--gold-2)); box-shadow: 0 0 30px rgba(255, 184, 0, .6); }
 .loader__bolt { position: absolute; inset: 0; margin: auto; width: 26px; height: 26px; fill: #000; stroke: none; mix-blend-mode: normal; }
+.loader__logo { width: 98px; height: auto; border-radius: 14px; margin-bottom: 8px; }
 .loader__pct { font: 700 2.4rem/1 var(--f-display); color: var(--text); }
 .loader__txt { font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
 .no-loader .loader { display: none; }
@@ -146,11 +147,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .header__in { height: 100%; display: flex; align-items: center; gap: 12px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; margin-right: auto; }
 .logo__mark {
-  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 11px;
-  font: 700 1.15rem/1 var(--f-display); letter-spacing: -.02em;
-  color: #fff; background: linear-gradient(145deg, #2f8bff, #0f3d99);
-  border: 1.5px solid rgba(255,255,255,.35);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.4), 0 6px 20px -6px rgba(47, 139, 255, .6);
+  display: block; height: 44px; width: auto; border-radius: 10px; background: #f7f7f7;
+  box-shadow: 0 6px 20px -8px rgba(47, 139, 255, .55);
 }
 .logo__txt { font: 600 .72rem/1.05 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .logo__txt b { display: block; font: 700 1.05rem/1 var(--f-display); letter-spacing: .01em; color: var(--text); }
@@ -483,6 +481,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* ---------- Footer ---------- */
 .footer { padding: 46px 0 120px; border-top: 1px solid var(--line); background: #070708; }
 .footer__in { display: grid; gap: 16px; justify-items: start; }
+.footer__logo { display: block; width: 180px; height: auto; border-radius: 18px; }
 .footer p { color: var(--muted); }
 .footer p small { display: block; margin-top: 6px; color: #8a8a94; }
 .footer p a { color: var(--gold); }
@@ -644,6 +643,14 @@ body.mbar-on .wa-btn { opacity: 0; transform: scale(.6); pointer-events: none; }
 }
 
 
+
+/* Escritorio angosto: el menú completo no cabe junto al logo y el teléfono */
+@media (min-width: 960px) and (max-width: 1199px) {
+  .header__call span { display: none; }
+  .logo__txt { display: none; }
+  .nav a:not(.btn) { padding: 8px 10px; white-space: nowrap; }
+}
+.nav a, .header__call { white-space: nowrap; }
 
 /* ---------- Movimiento reducido ---------- */
 @media (prefers-reduced-motion: reduce) {

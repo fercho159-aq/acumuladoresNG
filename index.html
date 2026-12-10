@@ -46,7 +46,7 @@
 
   <!-- Iconos y app -->
   <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0a0a0b">
@@ -79,8 +79,8 @@
         "alternateName": ["ANG Acumuladores", "Acumuladores ANG"],
         "description": "Venta e instalación de baterías (acumuladores) LTH, Gonher, Full Power y Xtreme para auto y moto. Diagnóstico de batería, revisión del alternador y sistema de carga.",
         "url": "https://acumuladoresng.vercel.app/",
-        "logo": "https://acumuladoresng.vercel.app/assets/img/icon-512.png",
-        "image": ["https://acumuladoresng.vercel.app/assets/img/og-image.jpg"],
+        "logo": {"@type": "ImageObject", "url": "https://acumuladoresng.vercel.app/assets/img/logo-512.png", "width": 512, "height": 512},
+        "image": ["https://acumuladoresng.vercel.app/assets/img/og-image.jpg", "https://acumuladoresng.vercel.app/assets/img/logo-512.png"],
         "telephone": "+525574806811",
         "priceRange": "$$",
         "currenciesAccepted": "MXN",
@@ -211,6 +211,7 @@
 
 <!-- ================= LOADER (animación de entrada) ================= -->
 <div class="loader" aria-hidden="true">
+  <img class="loader__logo" src="assets/img/logo-isotipo.webp" width="98" height="80" alt="">
   <div class="loader__batt">
     <div class="loader__cap"></div>
     <div class="loader__fill"></div>
@@ -233,7 +234,7 @@
 <header class="header" data-header>
   <div class="container header__in">
     <a href="#inicio" class="logo" aria-label="Acumuladores Nueva Generación — inicio">
-      <span class="logo__mark">ANG</span>
+      <img class="logo__mark" src="assets/img/logo-isotipo.webp" width="54" height="44" alt="">
       <span class="logo__txt">Acumuladores<br><b>Nueva Generación</b></span>
     </a>
     <nav class="nav" data-nav aria-label="Principal">
@@ -307,8 +308,8 @@
         <rect x="28" y="80" width="384" height="246" rx="18" fill="url(#hb-body)" stroke="rgba(255,255,255,.08)"/>
         <!-- etiqueta -->
         <rect x="52" y="108" width="336" height="190" rx="14" fill="#0f0f12" stroke="rgba(255,184,0,.35)"/>
-        <text x="80" y="160" class="hb-brand">ANG</text>
-        <text x="82" y="184" class="hb-tag">NUEVA GENERACIÓN</text>
+        <rect x="76" y="118" width="140" height="76" rx="10" fill="#f7f7f7"/>
+        <image href="assets/img/logo-isotipo.webp" x="80" y="121" width="132" height="70" preserveAspectRatio="xMidYMid meet"/>
         <path d="M300 128 270 180h24l-10 46 42-60h-26l12-38z" fill="url(#hb-gold)" filter="url(#hb-glow)" class="hb-bolt"/>
         <!-- celdas de carga -->
         <g class="hb-cells">
@@ -318,7 +319,7 @@
           <rect x="254" y="222" width="48" height="52" rx="6" class="hb-cell"/>
           <rect x="312" y="222" width="48" height="52" rx="6" class="hb-cell"/>
         </g>
-        <text x="80" y="212" class="hb-meta">CARGA</text>
+        <text x="80" y="214" class="hb-meta">CARGA</text>
         <text x="360" y="212" text-anchor="end" class="hb-meta hb-meta--gold"><tspan data-hb-pct>100</tspan>%</text>
       </svg>
       <div class="float-card float-card--a" data-float>
@@ -689,7 +690,7 @@
 
 <footer class="footer">
   <div class="container footer__in">
-    <a href="#inicio" class="logo"><span class="logo__mark">ANG</span><span class="logo__txt">Acumuladores<br><b>Nueva Generación</b></span></a>
+    <a href="#inicio" class="footer__logo-link" aria-label="Acumuladores Nueva Generación — inicio"><img class="footer__logo" src="assets/img/logo-ang.webp" width="180" height="186" alt="Logotipo de Acumuladores Nueva Generación" loading="lazy"></a>
     <p>Baterías para auto y moto en Ojo de Agua, Tecámac y Ecatepec.<br><small>Km 33.5 Carr. Federal México–Pachuca, San Pedro Atzompa, 55770 Tecámac, Méx. · <a href="tel:+525574806811">55 7480 6811</a></small></p>
     <div class="footer__links">
       <a href="https://www.tiktok.com/@acumuladoresang" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ic"><use href="#i-tt"/></svg></a>
